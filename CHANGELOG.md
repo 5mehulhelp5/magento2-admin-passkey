@@ -6,6 +6,12 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-07
+
+### Fixed
+
+- Admin password login no longer fails with a TypeError. The password fallback plugin is declared on both `Magento\Backend\Model\Auth` and `Magento\User\Model\User`, and `beforeLogin()` now accepts both subjects.
+
 ## [1.1.0] - 2026-11-02
 
 ### Security
@@ -73,7 +79,8 @@ Initial release — enterprise Magento 2 Admin security suite:
 - CLI commands (`adminpasskey:*`)
 - Admin reports and system menu pages
 
-[Unreleased]: https://github.com/falconmedia/magento2-admin-passkey/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/falconmedia/magento2-admin-passkey/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/falconmedia/magento2-admin-passkey/releases/tag/v1.1.1
 [1.1.0]: https://github.com/falconmedia/magento2-admin-passkey/releases/tag/v1.1.0
 [1.0.1]: https://github.com/falconmedia/magento2-admin-passkey/releases/tag/v1.0.1
 [1.0.0]: https://github.com/falconmedia/magento2-admin-passkey/releases/tag/v1.0.0
