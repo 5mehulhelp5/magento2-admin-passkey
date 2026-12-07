@@ -530,3 +530,7 @@
 "Passkeys are disabled.","Passkeys zijn uitgeschakeld."
 "New passkey registered on your Admin account","Nieuwe passkey geregistreerd op je Admin-account"
 "Password login is disabled. Please sign in with your passkey.","Inloggen met wachtwoord is uitgeschakeld. Log in met je passkey."
+"Password fallback cannot be disabled while SendCloud is installed: SendCloud signs in with an Admin username and password.","Wachtwoord-fallback kan niet worden uitgeschakeld zolang SendCloud is geïnstalleerd: SendCloud logt in met een Admin-gebruikersnaam en -wachtwoord."
+"API Integrations","API-koppelingen"
+"SendCloud is installed but password fallback is disabled, so SendCloud cannot sign in. Enable password fallback.","SendCloud is geïnstalleerd maar wachtwoord-fallback staat uit, dus SendCloud kan niet inloggen. Schakel wachtwoord-fallback in."
+"Installed API integrations can sign in.","Geïnstalleerde API-koppelingen kunnen inloggen."
