@@ -6,6 +6,10 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- **SendCloud guard on password fallback.** SendCloud obtains its Admin token with a username and password, which "Enable Password Fallback: No" rejects. While `SendCloud_SendCloud` is enabled, saving the fallback as "No" is refused with a clear message, and a new *API Integrations* health check reports an error if the fallback is disabled anyway (for example via `config:set --lock-env`).
+
 ## [1.1.1] - 2026-12-07
 
 ### Fixed

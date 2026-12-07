@@ -574,3 +574,7 @@
 "Passkeys are disabled.","Passkeys are disabled."
 "New passkey registered on your Admin account","New passkey registered on your Admin account"
 "Password login is disabled. Please sign in with your passkey.","Password login is disabled. Please sign in with your passkey."
+"Password fallback cannot be disabled while SendCloud is installed: SendCloud signs in with an Admin username and password.","Password fallback cannot be disabled while SendCloud is installed: SendCloud signs in with an Admin username and password."
+"API Integrations","API Integrations"
+"SendCloud is installed but password fallback is disabled, so SendCloud cannot sign in. Enable password fallback.","SendCloud is installed but password fallback is disabled, so SendCloud cannot sign in. Enable password fallback."
+"Installed API integrations can sign in.","Installed API integrations can sign in."
