@@ -6,6 +6,8 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-07
+
 ### Added
 
 - **SendCloud guard on password fallback.** SendCloud obtains its Admin token with a username and password, which "Enable Password Fallback: No" rejects. While `SendCloud_SendCloud` is enabled, saving the fallback as "No" is refused with a clear message, and a new *API Integrations* health check reports an error if the fallback is disabled anyway (for example via `config:set --lock-env`).
@@ -83,7 +85,8 @@ Initial release — enterprise Magento 2 Admin security suite:
 - CLI commands (`adminpasskey:*`)
 - Admin reports and system menu pages
 
-[Unreleased]: https://github.com/falconmedia/magento2-admin-passkey/compare/v1.1.1...HEAD
+[Unreleased]: https://github.com/falconmedia/magento2-admin-passkey/compare/v1.1.2...HEAD
+[1.1.2]: https://github.com/falconmedia/magento2-admin-passkey/releases/tag/v1.1.2
 [1.1.1]: https://github.com/falconmedia/magento2-admin-passkey/releases/tag/v1.1.1
 [1.1.0]: https://github.com/falconmedia/magento2-admin-passkey/releases/tag/v1.1.0
 [1.0.1]: https://github.com/falconmedia/magento2-admin-passkey/releases/tag/v1.0.1
